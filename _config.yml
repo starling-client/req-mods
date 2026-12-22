@@ -21,7 +21,7 @@
 title: Starling Mods Request
 description: You can submit your mod request here
 baseurl: "/req-mods" # the subpath of your site, e.g. /blog
-url: "https://starling-client.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://starling.vasys.ru" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Build settings
 
