@@ -35,6 +35,8 @@ url: "https://starling.vasys.ru" # the base hostname & protocol for your site, e
 #
 exclude:
   - README.md
+  - script
+  - test
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/
